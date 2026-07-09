@@ -1,0 +1,39 @@
+# Nix
+.direnv/
+.envrc.local
+result
+result-*
+
+# CMake
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+
+# STM32
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.o
+*.d
+*.su
+
+# .NET
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+
+# JetBrains
+.idea/
+.run/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+test.ps1

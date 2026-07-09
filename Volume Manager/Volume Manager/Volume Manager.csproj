@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>WinExe</OutputType>
+        <TargetFramework>net10.0-windows</TargetFramework>
+        <RootNamespace>VolumeManager</RootNamespace>
+        <Nullable>enable</Nullable>
+        <UseWindowsForms>true</UseWindowsForms>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <ApplicationIcon>Assets\AppIcon.ico</ApplicationIcon>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <EmbeddedResource Include="Assets\AppIcon.ico" LogicalName="AppIcon.ico" />
+        <EmbeddedResource Include="Assets\Fonts\SpaceGrotesk-Regular.ttf" LogicalName="SpaceGrotesk-Regular.ttf" />
+        <EmbeddedResource Include="Assets\Fonts\SpaceGrotesk-Medium.ttf" LogicalName="SpaceGrotesk-Medium.ttf" />
+        <EmbeddedResource Include="Assets\Fonts\SpaceGrotesk-Bold.ttf" LogicalName="SpaceGrotesk-Bold.ttf" />
+        <EmbeddedResource Include="Assets\Fonts\IBMPlexMono-Regular.ttf" LogicalName="IBMPlexMono-Regular.ttf" />
+        <EmbeddedResource Include="Assets\Fonts\IBMPlexMono-Medium.ttf" LogicalName="IBMPlexMono-Medium.ttf" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <PackageReference Include="System.IO.Ports" Version="11.0.0-preview.5.26302.115"/>
+        <PackageReference Include="NAudio" Version="2.2.1"/>
+    </ItemGroup>
+
+</Project>
